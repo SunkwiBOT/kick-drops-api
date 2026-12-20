@@ -436,7 +436,7 @@ const changedCampaigns = ({ campaigns }: KickDropsResponseType) =>
 [`drops.json`](drops.json) and [`emotes.json`](emotes.json) are snapshots of
 `GET /drops/campaigns` and `GET /emotes`, in the same flat format
 ([`KickDropsSnapshotType`](types.ts) and [`KickEmotesSnapshotType`](types.ts)).
-A GitHub Actions workflow fetches them every 10 minutes and commits them only
+A GitHub Actions workflow fetches them every 15 minutes and commits them only
 when their content changes, so:
 
 - `refreshedAt` is the scan the snapshot comes from, not the latest scan;
@@ -448,7 +448,7 @@ when their content changes, so:
   `UPCOMING` campaign whose `startAt` has passed since then has started;
 - `version` and `changedAt` are kept;
 - a run the API refuses (`429`) or cannot answer (`5xx`, no answer in time)
-  keeps the last snapshot and tries again 10 minutes later.
+  keeps the last snapshot and tries again 15 minutes later.
 
 The Git history of this repository is the archive: `git log -p drops.json`
 shows every real change.
