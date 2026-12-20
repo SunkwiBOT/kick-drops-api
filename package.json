@@ -1,0 +1,31 @@
+{
+  "name": "kick-drops-api",
+  "version": "1.0.0",
+  "description": "Snapshots and types of the Kick Alerts public API: every Kick Drops campaign and global emote, refreshed every minute.",
+  "homepage": "https://kick-alerts.com/api",
+  "type": "module",
+  "scripts": {
+    "fetch:drops": "bun run fetch-drops.ts",
+    "fetch:emotes": "bun run fetch-emotes.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "Kick",
+    "Kick Drops",
+    "Kick Drops API",
+    "Kick Campaigns",
+    "Kick Campaigns API",
+    "Kick Emotes",
+    "Kick Emotes API",
+    "Kick Alerts",
+    "Kick Alerts API",
+    "API key",
+    "Free API"
+  ],
+  "author": "https://twitter.com/sunkwii",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/bun": "^1.4.4",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "emotes": [
+    {
+      "firstSeenAt": null,
+      "id": "3753119",
+      "imageUrl": "https://files.kick.com/emotes/3753119/fullsize",
+      "name": "asmonSmash",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5380971",
+      "imageUrl": "https://files.kick.com/emotes/5380971/fullsize",
+      "name": "AURAPULSE",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756662",
+      "imageUrl": "https://files.kick.com/emotes/5756662/fullsize",
+      "name": "AYAYA",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5882722",
+      "imageUrl": "https://files.kick.com/emotes/5882722/fullsize",
+      "name": "BANG",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4147910",
+      "imageUrl": "https://files.kick.com/emotes/4147910/fullsize",
+      "name": "BBoomer",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "39251",
+      "imageUrl": "https://files.kick.com/emotes/39251/fullsize",
+      "name": "beeBobble",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37217",
+      "imageUrl": "https://files.kick.com/emotes/37217/fullsize",
+      "name": "Bwop",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756614",
+      "imageUrl": "https://files.kick.com/emotes/5756614/fullsize",
+      "name": "CaptFail",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4148144",
+      "imageUrl": "https://files.kick.com/emotes/4148144/fullsize",
+      "name": "catblobDance",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4147900",
+      "imageUrl": "https://files.kick.com/emotes/4147900/fullsize",
+      "name": "catKISS",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37218",
+      "imageUrl": "https://files.kick.com/emotes/37218/fullsize",
+      "name": "Clap",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756616",
+      "imageUrl": "https://files.kick.com/emotes/5756616/fullsize",
+      "name": "DanceDance",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756666",
+      "imageUrl": "https://files.kick.com/emotes/5756666/fullsize",
+      "name": "DonoWall",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4147914",
+      "imageUrl": "https://files.kick.com/emotes/4147914/fullsize",
+      "name": "duckPls",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "3645850",
+      "imageUrl": "https://files.kick.com/emotes/3645850/fullsize",
+      "name": "EDDIE",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "39265",
+      "imageUrl": "https://files.kick.com/emotes/39265/fullsize",
+      "name": "EDMusiC",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756668",
+      "imageUrl": "https://files.kick.com/emotes/5756668/fullsize",
+      "name": "EZ",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756511",
+      "imageUrl": "https://files.kick.com/emotes/5756511/fullsize",
+      "name": "FLASHBANG",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "39402",
+      "imageUrl": "https://files.kick.com/emotes/39402/fullsize",
+      "name": "Flowie",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37243",
+      "imageUrl": "https://files.kick.com/emotes/37243/fullsize",
+      "name": "gachiGASM",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756671",
+      "imageUrl": "https://files.kick.com/emotes/5756671/fullsize",
+      "name": "GIGACHAD",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4055795",
+      "imageUrl": "https://files.kick.com/emotes/4055795/fullsize",
+      "name": "GnomeDisco",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4148076",
+      "imageUrl": "https://files.kick.com/emotes/4148076/fullsize",
+      "name": "HaHaa",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5273247",
+      "imageUrl": "https://files.kick.com/emotes/5273247/fullsize",
+      "name": "highCortisol",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4148074",
+      "imageUrl": "https://files.kick.com/emotes/4148074/fullsize",
+      "name": "HYPERCLAP",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5452913",
+      "imageUrl": "https://files.kick.com/emotes/5452913/fullsize",
+      "name": "JudgeJackson",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4147902",
+      "imageUrl": "https://files.kick.com/emotes/4147902/fullsize",
+      "name": "KEKBye",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37225",
+      "imageUrl": "https://files.kick.com/emotes/37225/fullsize",
+      "name": "KEKLEO",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37226",
+      "imageUrl": "https://files.kick.com/emotes/37226/fullsize",
+      "name": "KEKW",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5470844",
+      "imageUrl": "https://files.kick.com/emotes/5470844/fullsize",
+      "name": "kickclassic",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5339426",
+      "imageUrl": "https://files.kick.com/emotes/5339426/fullsize",
+      "name": "kickDrops",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756621",
+      "imageUrl": "https://files.kick.com/emotes/5756621/fullsize",
+      "name": "kkHuh",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5273243",
+      "imageUrl": "https://files.kick.com/emotes/5273243/fullsize",
+      "name": "lowCortisol",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37227",
+      "imageUrl": "https://files.kick.com/emotes/37227/fullsize",
+      "name": "LULW",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4148128",
+      "imageUrl": "https://files.kick.com/emotes/4148128/fullsize",
+      "name": "mericCat",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756381",
+      "imageUrl": "https://files.kick.com/emotes/5756381/fullsize",
+      "name": "modCheck",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5273241",
+      "imageUrl": "https://files.kick.com/emotes/5273241/fullsize",
+      "name": "MOGGED",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756628",
+      "imageUrl": "https://files.kick.com/emotes/5756628/fullsize",
+      "name": "MuteD",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756504",
+      "imageUrl": "https://files.kick.com/emotes/5756504/fullsize",
+      "name": "NODDERS",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756602",
+      "imageUrl": "https://files.kick.com/emotes/5756602/fullsize",
+      "name": "NugTime",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4055796",
+      "imageUrl": "https://files.kick.com/emotes/4055796/fullsize",
+      "name": "ODAJAM",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37229",
+      "imageUrl": "https://files.kick.com/emotes/37229/fullsize",
+      "name": "OOOO",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756623",
+      "imageUrl": "https://files.kick.com/emotes/5756623/fullsize",
+      "name": "OuttaPocket",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4147892",
+      "imageUrl": "https://files.kick.com/emotes/4147892/fullsize",
+      "name": "PatrickBoo",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37232",
+      "imageUrl": "https://files.kick.com/emotes/37232/fullsize",
+      "name": "PeepoClap",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37245",
+      "imageUrl": "https://files.kick.com/emotes/37245/fullsize",
+      "name": "peepoDJ",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756675",
+      "imageUrl": "https://files.kick.com/emotes/5756675/fullsize",
+      "name": "peepoRiot",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37233",
+      "imageUrl": "https://files.kick.com/emotes/37233/fullsize",
+      "name": "PogU",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37230",
+      "imageUrl": "https://files.kick.com/emotes/37230/fullsize",
+      "name": "POLICE",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756627",
+      "imageUrl": "https://files.kick.com/emotes/5756627/fullsize",
+      "name": "politeCat",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4147888",
+      "imageUrl": "https://files.kick.com/emotes/4147888/fullsize",
+      "name": "ppJedi",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37234",
+      "imageUrl": "https://files.kick.com/emotes/37234/fullsize",
+      "name": "Prayge",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756644",
+      "imageUrl": "https://files.kick.com/emotes/5756644/fullsize",
+      "name": "ratJAM",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4148081",
+      "imageUrl": "https://files.kick.com/emotes/4148081/fullsize",
+      "name": "Sadge",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756676",
+      "imageUrl": "https://files.kick.com/emotes/5756676/fullsize",
+      "name": "SenpaiWhoo",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5380973",
+      "imageUrl": "https://files.kick.com/emotes/5380973/fullsize",
+      "name": "shoulderRoll",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5755651",
+      "imageUrl": "https://files.kick.com/emotes/5755651/fullsize",
+      "name": "SIT",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756632",
+      "imageUrl": "https://files.kick.com/emotes/5756632/fullsize",
+      "name": "SUSSY",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "37236",
+      "imageUrl": "https://files.kick.com/emotes/37236/fullsize",
+      "name": "ThisIsFine",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756677",
+      "imageUrl": "https://files.kick.com/emotes/5756677/fullsize",
+      "name": "TriKool",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "3645849",
+      "imageUrl": "https://files.kick.com/emotes/3645849/fullsize",
+      "name": "TRUEING",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "4147884",
+      "imageUrl": "https://files.kick.com/emotes/4147884/fullsize",
+      "name": "vibePls",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756678",
+      "imageUrl": "https://files.kick.com/emotes/5756678/fullsize",
+      "name": "WeirdChamp",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    },
+    {
+      "firstSeenAt": null,
+      "id": "5756680",
+      "imageUrl": "https://files.kick.com/emotes/5756680/fullsize",
+      "name": "WeSmart",
+      "subscribersOnly": false,
+      "changedAt": "2026-11-29T01:05:34.717Z",
+      "version": 1
+    }
+  ],
+  "refreshedAt": "2026-12-20T04:15:00.002Z"
+}

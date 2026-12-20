@@ -1,0 +1,156 @@
+{
+  "campaigns": [
+    {
+      "accountLinkUrl": null,
+      "category": {
+        "id": "13155",
+        "imageUrl": "https://files.kick.com/images/subcategories/13155/banner/52ddce2b-7aee-4097-9cf4-7e8de52fa6b7",
+        "name": "Grand Theft Auto VI (GTA)",
+        "slug": "grand-theft-auto-vi"
+      },
+      "channels": {
+        "allowed": [],
+        "isRestricted": false
+      },
+      "drops": [
+        {
+          "id": "01M7NS7WFPJJ7FSSE92S00DCGF",
+          "imageUrl": "https://ext.cdn.kick.com/drops/reward-image/01m7ns7wfpjj7fsse92s00dcgf-01m7ns7wg08mcw6tprgcbxff6e.png",
+          "kind": "BADGE",
+          "name": "SunsetK",
+          "requiredMinutes": 15000
+        }
+      ],
+      "endAt": "2027-01-01T00:00:00Z",
+      "firstSeenAt": null,
+      "id": "01M7NSNCG7V3T2W54EHBWD1J3W",
+      "name": "Sunset Drop",
+      "owner": {
+        "name": "KICK"
+      },
+      "startAt": "2026-11-18T11:00:00Z",
+      "webUrl": "https://kick-alerts.com/drops/grand-theft-auto-vi#campaign-01M7NSNCG7V3T2W54EHBWD1J3W",
+      "changedAt": "2026-12-08T21:28:52.226Z",
+      "version": 1,
+      "status": "ACTIVE"
+    },
+    {
+      "accountLinkUrl": "https://rotk.app/connections/kick",
+      "category": {
+        "id": "14321",
+        "imageUrl": "https://files.kick.com/images/subcategories/14321/banner/628d7b73-274d-4e49-bf17-d2990a67b169",
+        "name": "Return Of The King",
+        "slug": "return-of-the-king"
+      },
+      "channels": {
+        "allowed": [],
+        "isRestricted": false
+      },
+      "drops": [
+        {
+          "id": "01M8S6RXQWNX4T4CQ2JTQGZ6BD",
+          "imageUrl": "https://ext.cdn.kick.com/drops/reward-image/01m8s6rxqwnx4t4cq2jtqgz6bd-01m8s6rxqwnx4t4cq2jxy2dwgc.png",
+          "kind": "IN_GAME_ITEM",
+          "name": "Kick Tactical Helmet",
+          "requiredMinutes": 720
+        },
+        {
+          "id": "01M8S6SJWN1E0FZWDMAH9ZR7SK",
+          "imageUrl": "https://ext.cdn.kick.com/drops/reward-image/01m8s6sjwn1e0fzwdmah9zr7sk-01m8s6sjwn1e0fzwdmajdpsefd.png",
+          "kind": "IN_GAME_ITEM",
+          "name": "Kick AR-15",
+          "requiredMinutes": 2100
+        },
+        {
+          "id": "01M8S6TB0SPAZPXV878V68K9S2",
+          "imageUrl": "https://ext.cdn.kick.com/drops/reward-image/01m8s6tb0spazpxv878v68k9s2-01m8s6tb0spazpxv878vwhrjws.png",
+          "kind": "IN_GAME_ITEM",
+          "name": "Kick Parachute",
+          "requiredMinutes": 60
+        }
+      ],
+      "endAt": "2026-12-31T00:00:00Z",
+      "firstSeenAt": "2026-12-03T00:01:00.596Z",
+      "id": "01M8S6XX9ZGNKZJMA48445SZGP",
+      "name": "ROTK X KICK December",
+      "owner": {
+        "name": "Return Of The King"
+      },
+      "startAt": "2026-12-05T00:00:00Z",
+      "webUrl": "https://kick-alerts.com/drops/return-of-the-king#campaign-01M8S6XX9ZGNKZJMA48445SZGP",
+      "changedAt": "2026-12-03T00:01:00.596Z",
+      "version": 1,
+      "status": "ACTIVE"
+    },
+    {
+      "accountLinkUrl": "https://kick.facepunch.com/",
+      "category": {
+        "id": "13",
+        "imageUrl": "https://files.kick.com/images/subcategories/13/banner/coajjj.jpg",
+        "name": "Rust",
+        "slug": "rust"
+      },
+      "channels": {
+        "allowed": [],
+        "isRestricted": false
+      },
+      "drops": [
+        {
+          "id": "01M9XNA4RA0JM1TVHEYSNJB298",
+          "imageUrl": "https://ext.cdn.kick.com/drops/reward-image/01m9xna4ra0jm1tvheysnjb298-01m9xna4ra0jm1tvheyvaz9dq3.png",
+          "kind": "IN_GAME_ITEM",
+          "name": "Christmas Sleigh Box",
+          "requiredMinutes": 60
+        },
+        {
+          "id": "01M9XNAYFVEAHXXAD2QSH40RSD",
+          "imageUrl": "https://ext.cdn.kick.com/drops/reward-image/01m9xnayfveahxxad2qsh40rsd-01m9xnayfveahxxad2qtm5r4hq.png",
+          "kind": "IN_GAME_ITEM",
+          "name": "Christmas Cookie Knife",
+          "requiredMinutes": 120
+        },
+        {
+          "id": "01M9XNBQB02ZQQ8GQJSRMZSB28",
+          "imageUrl": "https://ext.cdn.kick.com/drops/reward-image/01m9xnbqb02zqq8gqjsrmzsb28-01m9xnbqb02zqq8gqjssmb80y4.png",
+          "kind": "IN_GAME_ITEM",
+          "name": "Gingerbread Furnace",
+          "requiredMinutes": 180
+        },
+        {
+          "id": "01M9XNCMPJY186WQJF9GJSFWC8",
+          "imageUrl": "https://ext.cdn.kick.com/drops/reward-image/01m9xncmpjy186wqjf9gjsfwc8-01m9xncmpjy186wqjf9jye7mkd.png",
+          "kind": "IN_GAME_ITEM",
+          "name": "Gift Bed",
+          "requiredMinutes": 240
+        },
+        {
+          "id": "01M9XNEJZ9Z2Q4NHRD73K04QE9",
+          "imageUrl": "https://ext.cdn.kick.com/drops/reward-image/01m9xnejz9z2q4nhrd73k04qe9-01m9xnejz9z2q4nhrd75fnhr8e.png",
+          "kind": "IN_GAME_ITEM",
+          "name": "Frosty Gingerbread Door",
+          "requiredMinutes": 300
+        },
+        {
+          "id": "01M9XNFBWNH6MGKKNA5KBCCW73",
+          "imageUrl": "https://ext.cdn.kick.com/drops/reward-image/01m9xnfbwnh6mgkkna5kbccw73-01m9xnfbwnh6mgkkna5ngvm051.png",
+          "kind": "IN_GAME_ITEM",
+          "name": "Gingerbread HMLMG",
+          "requiredMinutes": 360
+        }
+      ],
+      "endAt": "2027-01-07T19:00:00Z",
+      "firstSeenAt": "2026-12-15T20:33:00.410Z",
+      "id": "01M9XNPQMCG988YK7G7R974AQZ",
+      "name": "Rustmas 2026",
+      "owner": {
+        "name": "Facepunch Studios"
+      },
+      "startAt": "2026-12-17T19:00:00Z",
+      "webUrl": "https://kick-alerts.com/drops/rust#campaign-01M9XNPQMCG988YK7G7R974AQZ",
+      "changedAt": "2026-12-17T19:01:00.789Z",
+      "version": 2,
+      "status": "ACTIVE"
+    }
+  ],
+  "refreshedAt": "2026-12-20T04:25:00.374Z"
+}
